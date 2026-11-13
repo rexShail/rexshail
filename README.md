@@ -1,120 +1,154 @@
-# Hi, I'm Rex Shail 👋
+# Hi, I'm Shailender Singh 👋
 
-## AI Engineer | Building Production-Ready Intelligent Systems
+### Technical Architect | FinTech & AI Engineer | Decisioning & Fraud Prevention Specialist
 
-I design, build, deploy, and continuously improve AI products that solve real business problems. My work spans the complete AI product lifecycle—from data preparation and experimentation to scalable APIs, cloud deployment, monitoring, and optimization.
+I build scalable enterprise platforms, intelligent decisioning systems, and AI-powered solutions that solve complex business problems.
 
----
+With **13+ years of experience in software engineering and technical architecture**, I specialize in financial technology, digital banking, customer acquisition, credit decisioning, fraud prevention, and enterprise application development.
 
-## What I Build
+Currently focused on combining my FinTech domain expertise with **Generative AI, Machine Learning, AI Agents, and intelligent automation** to build the next generation of enterprise systems.
 
-- **Generative AI and LLM applications** with reliable retrieval, structured outputs, evaluation, and observability
-- **AI agents and multi-agent workflows** for intelligent automation and knowledge-intensive tasks
-- **Retrieval-augmented generation systems** covering ingestion, hybrid search, reranking, and grounded responses
-- **Computer vision and NLP solutions** for classification, detection, segmentation, and text intelligence
-- **Machine learning prediction systems** and recommendation engines designed for production use
-- **Scalable AI APIs and services** with strong integration, performance, and deployment practices
-- **MLOps pipelines** for training, model versioning, monitoring, continuous evaluation, and reliable releases
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rexshail/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/rexShail)
 
 ---
 
-## Core Expertise
+## 🚀 What I Do
 
-### Large Language Models and AI Agents
-
-- GPT, Claude, Llama, Mistral, Gemini, and fine-tuned models
-- LangChain, LangGraph, LlamaIndex, CrewAI, and AutoGen
-- Prompt engineering, function calling, structured outputs, and tool orchestration
-- MCP, agent memory, multi-agent systems, and human-in-the-loop workflows
-- RAG, embeddings, vector search, hybrid retrieval, reranking, and document processing
-- Ragas, LLM-as-a-Judge, hallucination detection, retrieval metrics, and response evaluation
-- LoRA, QLoRA, PEFT, parameter-efficient fine-tuning, and domain adaptation
-
-### Machine Learning and Deep Learning
-
-- Scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, and Hyperopt
-- PyTorch, TensorFlow, Keras, ONNX Runtime, TorchVision, and Detectron2
-- OpenCV, YOLO, object detection, image classification, and segmentation
-- Hugging Face Transformers, spaCy, NLTK, sentence transformers, and Whisper
-- Diffusion models, Stable Diffusion, GANs, VAEs, and generative media
-- MLflow, Weights & Biases, TensorBoard, experiment tracking, and model evaluation
-
-### Data and AI Engineering
-
-- Python, JavaScript, TypeScript, R, SQL, and Bash
-- NumPy, pandas, Polars, SciPy, Matplotlib, Seaborn, and Plotly
-- Apache Spark, PySpark, Kafka, Airflow, dbt, and event-driven pipelines
-- PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, and cloud data warehouses
-- Snowflake, BigQuery, Redshift, and Databricks
-- Feature engineering, data validation, ETL, schema management, and reproducible workflows
-
-### Deployment and MLOps
-
-- FastAPI, Flask, Django REST Framework, REST, GraphQL, gRPC, and WebSockets
-- Docker, Kubernetes, Helm, GitHub Actions, CI/CD, GitOps, and Infrastructure as Code
-- AWS, Microsoft Azure, and Google Cloud Platform
-- TensorFlow Serving, TorchServe, Triton, vLLM, and serverless AI
-- API gateways, load balancing, autoscaling, monitoring, observability, and A/B testing
+- **Technical Architecture:** Designing scalable, resilient, and distributed enterprise applications.
+- **FinTech & Digital Banking:** Building banking platforms, digital onboarding, and customer acquisition solutions.
+- **Decisioning Systems:** Working with FICO Decision Modeler, Platform Orchestration (PLOR), business rules, and credit decisioning.
+- **Fraud Prevention:** Applying intelligent decisioning and data-driven approaches to financial risk management.
+- **AI Engineering:** Exploring and building solutions using LLMs, RAG, AI Agents, and machine learning.
+- **Backend Engineering:** Developing scalable APIs, microservices, and event-driven applications.
+- **Engineering Leadership:** Leading distributed engineering teams across India, USA, and Saudi Arabia.
 
 ---
 
-## Technology Stack
+## 💼 Professional Experience
 
+**13+ Years in Software Engineering & Technical Leadership**
+
+My professional journey includes working with global organizations and enterprise technology platforms.
+
+- **Citibank:** Technical architecture and engineering for customer acquisition, digital onboarding, and financial decisioning platforms.
+- **Saudi Aramco:** Enterprise technology and software engineering.
+- **Halliburton:** Enterprise application development.
+- **NCR Corporation:** Software engineering and enterprise solutions.
+- **Tata Consultancy Services:** Earlier professional experience.
+
+My experience spans the complete software development lifecycle, from architecture and technical design to implementation, production support, and global delivery.
+
+---
+
+## 🧠 Technology Stack
+
+### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+### Backend & Frameworks
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+### Frontend
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+
+### AI & Machine Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-### Vector Databases and Search
+Areas of focus:
+- Generative AI and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Agentic Workflows
+- Machine Learning and Deep Learning
+- Fraud Detection and Predictive Analytics
+- Intelligent Business Automation
 
-Pinecone · Weaviate · Milvus · Qdrant · Chroma · FAISS · pgvector
-
----
-
-## Engineering Approach
-
-I treat AI engineering as a production discipline, not just a model-building exercise.
-
-- Start with measurable business and technical outcomes
-- Build strong data foundations before adding complexity
-- Establish baselines and evaluate quality with the right metrics
-- Combine deterministic software engineering with probabilistic AI behavior
-- Design for scale, reliability, cost, latency, security, and observability
-- Monitor models and AI applications continuously after deployment
-- Keep systems maintainable through clean APIs, testing, documentation, and ownership
-
-> Good AI systems create measurable value, earn user trust, and remain dependable as data and requirements change.
+### Architecture & Engineering
+- Microservices Architecture
+- RESTful API Design
+- Distributed Systems
+- Enterprise Application Architecture
+- Event-Driven Architecture
+- Cloud-Native Application Development
+- CI/CD and DevOps
 
 ---
 
-## Featured Work
+## 🏦 FinTech & Decisioning Expertise
 
-Explore my repositories to see my latest projects, experiments, and open-source work:
+One of my core areas of specialization is financial decisioning technology.
 
-👉 [github.com/rexShail?tab=repositories](https://github.com/rexShail?tab=repositories)
+Key areas:
+
+- Credit card and retail banking customer acquisition.
+- Customer onboarding and identity verification workflows.
+- FICO Decision Modeler (DM).
+- FICO Platform Orchestration (PLOR).
+- Business rules and decision engines.
+- Credit policy implementation.
+- Fraud prevention and risk management.
+- Decisioning governance and production operations.
+
+I am particularly interested in combining traditional rule-based decisioning with machine learning and GenAI to create smarter financial systems.
 
 ---
 
-## GitHub Activity
+## 🔬 What I'm Exploring & Building
+
+My current technical interests include:
+
+| Area | Focus |
+|---|---|
+| AI Agents | Autonomous workflows and tool integration |
+| Generative AI | LLM applications and enterprise AI |
+| RAG | Knowledge retrieval and intelligent search |
+| Machine Learning | Predictive analytics and fraud detection |
+| AI Engineering | Production-ready AI APIs and applications |
+| FinTech AI | Intelligent credit and risk decisioning |
+
+---
+
+## 📌 Featured Projects
+
+Explore my repositories for software engineering, backend development, AI experiments, and practical implementations.
+
+- [FastAPI Portfolio](https://github.com/rexShail/fastapi_portfolio) – Python and FastAPI portfolio project.
+- [Explore All Repositories](https://github.com/rexShail?tab=repositories) – Explore my development work and experiments.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rexShail&show_icons=true&theme=github_dark&hide_border=true" alt="Rex Shail's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rexShail&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rexShail&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rexShail&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rexShail&theme=github-dark-blue&hide_border=true" />
 </p>
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
-I'm interested in challenging AI engineering work, meaningful collaborations, and conversations about building reliable AI systems.
+I'm interested in opportunities and collaborations involving:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rexshail-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rexshail/)
-[![GitHub](https://img.shields.io/badge/GitHub-rexShail-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rexShail)
+- AI Engineering and Applied AI
+- FinTech and Digital Banking
+- Fraud Prevention and Intelligent Decisioning
+- Technical Architecture and Solution Architecture
+- Enterprise AI and Agentic Systems
+
+**Let's build technology that solves real-world problems.**
+
+[LinkedIn](https://www.linkedin.com/in/rexshail/) | [GitHub](https://github.com/rexShail)
