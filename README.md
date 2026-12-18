@@ -1,128 +1,183 @@
 # Hi, I'm Shailender Singh 👋
 
-### Technical Architect | FinTech & AI Engineer | Decisioning & Fraud Prevention Specialist
+### Senior Technical Architect | Java, Python, GenAI & FinTech | 13+ Years
 
-I build scalable enterprise platforms, intelligent decisioning systems, and AI-powered solutions that solve complex business problems.
+**Building intelligent enterprise systems at the intersection of Software Engineering, FinTech, and Artificial Intelligence.**
 
-With **13+ years of experience in software engineering and technical architecture**, I specialize in financial technology, digital banking, customer acquisition, credit decisioning, fraud prevention, and enterprise application development.
+I am a Technical Architect with 13+ years of experience designing and delivering enterprise applications, digital banking platforms, credit decisioning systems, and AI powered solutions.
 
-Currently focused on combining my FinTech domain expertise with **Generative AI, Machine Learning, AI Agents, and intelligent automation** to build the next generation of enterprise systems.
+My experience combines enterprise architecture, backend engineering, financial risk management, and modern AI engineering.
+
+Currently focused on building scalable **Generative AI, Retrieval Augmented Generation (RAG), LLM powered applications, and intelligent automation systems** for enterprise use cases.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rexshail/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/rexShail)
 
 ---
 
-## 🚀 What I Do
+## 🚀 Professional Highlights
 
-- **Technical Architecture:** Designing scalable, resilient, and distributed enterprise applications.
-- **FinTech & Digital Banking:** Building banking platforms, digital onboarding, and customer acquisition solutions.
-- **Decisioning Systems:** Working with FICO Decision Modeler, Platform Orchestration (PLOR), business rules, and credit decisioning.
-- **Fraud Prevention:** Applying intelligent decisioning and data-driven approaches to financial risk management.
-- **AI Engineering:** Exploring and building solutions using LLMs, RAG, AI Agents, and machine learning.
-- **Backend Engineering:** Developing scalable APIs, microservices, and event-driven applications.
-- **Engineering Leadership:** Leading distributed engineering teams across India, USA, and Saudi Arabia.
+- **13+ Years of Experience:** Enterprise software engineering, technical architecture, and solution delivery.
+- **FinTech & Banking:** Digital onboarding, customer acquisition, credit decisioning, and fraud prevention.
+- **Enterprise AI:** Production grade RAG solution development using OpenAI LLMs and embedding models.
+- **Decision Intelligence:** FICO Decision Management Platform, business rules, and Pmml based predictive model integration.
+- **Backend Engineering:** Java, Spring Boot, Python, FastAPI, and microservices.
+- **Full-Stack Development:** Angular, React, JavaScript, and TypeScript.
+- **Global Delivery:** Cross-functional collaboration with teams across India, the United States, and Saudi Arabia.
 
----
+## 🧠 AI & Generative AI Engineering
 
-## 💼 Professional Experience
+My focus is on applying AI to real world enterprise problems rather than building isolated AI demonstrations.
 
-**13+ Years in Software Engineering & Technical Leadership**
+**Core areas:**
 
-My professional journey includes working with global organizations and enterprise technology platforms.
+- Generative AI and Large Language Models (LLMs)
+- Retrieval Augmented Generation (RAG)
+- Agentic AI and intelligent workflows
+- LangChain and LlamaIndex
+- OpenAI LLMs and embedding models
+- Semantic search and vector databases
+- Prompt engineering and input guardrails
+- AI evaluation: retrieval relevance, answer quality, and groundedness
+- Machine Learning model integration
+- AI powered business process automation
 
-- **Citibank:** Technical architecture and engineering for customer acquisition, digital onboarding, and financial decisioning platforms.
-- **Saudi Aramco:** Enterprise technology and software engineering.
-- **Halliburton:** Enterprise application development.
-- **NCR Corporation:** Software engineering and enterprise solutions.
-- **Tata Consultancy Services:** Earlier professional experience.
+### Enterprise RAG Implementation
 
-My experience spans the complete software development lifecycle, from architecture and technical design to implementation, production support, and global delivery.
+Architected and deployed a production grade RAG solution for validating enterprise credit decisioning strategies.
 
----
+**Business problem:** Comparing Excel based business rule specifications against implemented FICO decisioning strategies to identify inconsistencies and missing test scenarios.
 
-## 🧠 Technology Stack
+**Solution architecture and capabilities:**
+
+- Automated document ingestion from designated repositories.
+- Document processing and intelligent chunking.
+- OpenAI GPT 4 and embedding model integration.
+- Vector storage and retrieval using Neo4j and ChromaDB.
+- Semantic similarity search.
+- Retrieval relevance and answer quality evaluation.
+- Input guardrails for prompt validation and input filtering.
+- LLM powered identification of business rule discrepancies.
+
+**Business value:** Automated rule verification workflows and test scenario identification for Fraud and Risk teams.
+
+## 💻 Technology Stack
 
 ### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### Backend & Frameworks
+### Backend Engineering
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
 
-### Frontend
+### Frontend Engineering
+
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 
 ### AI & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
 
-Areas of focus:
-- Generative AI and Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Agentic Workflows
-- Machine Learning and Deep Learning
-- Fraud Detection and Predictive Analytics
-- Intelligent Business Automation
+### Databases & Cloud
 
-### Architecture & Engineering
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+
+### Enterprise Decisioning
+
+- FICO Decision Management Platform (DMP/Blaze)
+- Credit decisioning and business rules engines
+- PMML-based predictive model integration
+- Credit risk assessment
+- Fraud prevention and risk management
+- AML/KYC and digital onboarding workflows
+
+---
+
+## 🔬 Featured Projects
+
+### 1. RAG Chatbot Demo
+
+[![RAG Project](https://img.shields.io/badge/GitHub-RAG%20Chatbot%20Demo-181717?style=for-the-badge&logo=github)](https://github.com/rexShail/rag_chatbot_demo)
+
+A Python-based implementation demonstrating document ingestion, text chunking, embedding generation, vector storage, and semantic retrieval.
+
+**Technologies:** Python, LangChain, Google Gemini Embeddings, ChromaDB.
+
+### 2. FastAPI Portfolio
+
+[![FastAPI Project](https://img.shields.io/badge/GitHub-FastAPI%20Portfolio-009688?style=for-the-badge&logo=fastapi)](https://github.com/rexShail/fastapi_portfolio)
+
+A server-rendered portfolio application with REST APIs, Jinja templates, error handling, and interactive API documentation.
+
+**Technologies:** Python, FastAPI, Bootstrap, Jinja, REST APIs.
+
+[Explore all my repositories →](https://github.com/rexShail?tab=repositories)
+
+---
+
+## 🏦 FinTech & Enterprise Banking Experience
+
+My enterprise experience includes working on technology solutions for global organizations, particularly in financial services.
+
+**Key business domains:**
+
+- Digital customer onboarding and acquisition.
+- Credit card and retail banking decisioning.
+- Fraud detection and prevention.
+- Credit bureau integrations.
+- Identity verification and third-party integrations.
+- Business rules and decision strategy implementation.
+- Predictive ML model integration.
+- Production governance and release management.
+
+**Professional experience:** Tata Consultancy Services, Citi, NCR Corporation, and other enterprise technology engagements.
+
+---
+
+## 🏗️ Architecture & Engineering
+
+- Enterprise Solution Architecture
 - Microservices Architecture
-- RESTful API Design
+- REST API Design
 - Distributed Systems
-- Enterprise Application Architecture
-- Event-Driven Architecture
-- Cloud-Native Application Development
-- CI/CD and DevOps
+- Cloud-Native Applications
+- System Integration
+- Technical Design & Architecture Reviews
+- CI/CD and Release Governance
+- BDD Automation & Regression Testing
+- Production Support and Root Cause Analysis
 
 ---
 
-## 🏦 FinTech & Decisioning Expertise
+## 🎯 Current Technical Focus
 
-One of my core areas of specialization is financial decisioning technology.
-
-Key areas:
-
-- Credit card and retail banking customer acquisition.
-- Customer onboarding and identity verification workflows.
-- FICO Decision Modeler (DM).
-- FICO Platform Orchestration (PLOR).
-- Business rules and decision engines.
-- Credit policy implementation.
-- Fraud prevention and risk management.
-- Decisioning governance and production operations.
-
-I am particularly interested in combining traditional rule-based decisioning with machine learning and GenAI to create smarter financial systems.
-
----
-
-## 🔬 What I'm Exploring & Building
-
-My current technical interests include:
-
-| Area | Focus |
+| Domain | Focus |
 |---|---|
-| AI Agents | Autonomous workflows and tool integration |
-| Generative AI | LLM applications and enterprise AI |
-| RAG | Knowledge retrieval and intelligent search |
-| Machine Learning | Predictive analytics and fraud detection |
-| AI Engineering | Production-ready AI APIs and applications |
-| FinTech AI | Intelligent credit and risk decisioning |
-
----
-
-## 📌 Featured Projects
-
-Explore my repositories for software engineering, backend development, AI experiments, and practical implementations.
-
-- [FastAPI Portfolio](https://github.com/rexShail/fastapi_portfolio) – Python and FastAPI portfolio project.
-- [Explore All Repositories](https://github.com/rexShail?tab=repositories) – Explore my development work and experiments.
+| Generative AI | Enterprise LLM applications |
+| RAG | Intelligent document processing and retrieval |
+| Agentic AI | Tool integration and autonomous workflows |
+| AI Engineering | Production-ready AI applications |
+| FinTech AI | Credit risk and intelligent decisioning |
+| Backend Engineering | Python, FastAPI, Java, Spring Boot |
+| Architecture | Scalable enterprise solutions |
 
 ---
 
@@ -141,14 +196,15 @@ Explore my repositories for software engineering, backend development, AI experi
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities and collaborations involving:
+I am interested in opportunities and collaborations involving:
 
-- AI Engineering and Applied AI
-- FinTech and Digital Banking
-- Fraud Prevention and Intelligent Decisioning
-- Technical Architecture and Solution Architecture
-- Enterprise AI and Agentic Systems
+- AI Engineering and Generative AI
+- Senior Python / Java Engineering
+- AI Solution Architecture
+- Enterprise RAG and Agentic AI
+- FinTech, Banking and Decision Intelligence
 
-**Let's build technology that solves real-world problems.**
+**I believe the future of enterprise technology lies in combining strong software engineering foundations with practical AI capabilities.**
 
 [LinkedIn](https://www.linkedin.com/in/rexshail/) | [GitHub](https://github.com/rexShail)
+
